@@ -2,7 +2,7 @@ import os
 import json
 import hashlib
 import time
-from constants import CHRONO_DIR, COMMITS_DIR, INDEX_FILE, HEAD_FILE
+from .constants import CHRONO_DIR, COMMITS_DIR, INDEX_FILE, HEAD_FILE
 
 def load_commit_snapshot(commit_hash: str) -> dict:
     if not commit_hash:

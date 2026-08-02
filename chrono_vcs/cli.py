@@ -1,11 +1,9 @@
 import sys
-from repository import init
-from objects import add,rm
-from commits import commit, log
-from diff import diff
-from checkout import checkout
-from diff import diff
-
+from .repository import init
+from .objects import add,rm
+from .commits import commit, log
+from .diff import diff
+from .checkout import checkout
 args = sys.argv
 command = args[1] if len(args) > 1 else None
 if command == "init":

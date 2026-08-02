@@ -1,7 +1,7 @@
 import os
 import json
-from constants import CHRONO_DIR, COMMITS_DIR, HEAD_FILE, INDEX_FILE
-from commits import load_commit_snapshot 
+from .constants import CHRONO_DIR, COMMITS_DIR, HEAD_FILE, INDEX_FILE
+from .commits import load_commit_snapshot 
 
 def checkout(commit_hash: str):
     if not os.path.exists(CHRONO_DIR):

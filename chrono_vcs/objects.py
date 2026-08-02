@@ -1,5 +1,5 @@
 import os
-from constants import CHRONO_DIR, OBJECTS_DIR, COMMITS_DIR, INDEX_FILE, HEAD_FILE
+from .constants import CHRONO_DIR, OBJECTS_DIR, COMMITS_DIR, INDEX_FILE, HEAD_FILE
 import json
 import hashlib
 def add(filename):

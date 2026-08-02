@@ -1,7 +1,7 @@
 import os
 import difflib
-from constants import CHRONO_DIR, HEAD_FILE
-from commits import load_commit_snapshot 
+from .constants import CHRONO_DIR, HEAD_FILE
+from .commits import load_commit_snapshot 
 
 def diff():
     if not os.path.exists(CHRONO_DIR):
