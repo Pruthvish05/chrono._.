@@ -1,6 +1,6 @@
 import os
 import difflib
-from .constants import CHRONO_DIR, HEAD_FILE
+from .constants import CHRONO_DIR, HEAD_FILE, OBJECTS_DIR
 from .commits import load_commit_snapshot 
 
 def diff():
@@ -19,7 +19,6 @@ def diff():
         if not os.path.exists(filename):
             print(f"\n--- {filename} (Deleted in Working Directory) ---")
             continue
-        from constants import OBJECTS_DIR
         object_path = os.path.join(OBJECTS_DIR, file_hash)
         with open(object_path, 'r') as f:
             committed_lines = f.readlines()
