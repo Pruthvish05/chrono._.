@@ -18,7 +18,7 @@ classifiers = [
 ]
 
 [project.scripts]
-chrono = "cli:main"
+chrono = "chrono_vcs.cli:main"
 
 # CRITICAL FIX: Explicitly list your flat modules so setuptools doesn't guess
 [tool.setuptools]
