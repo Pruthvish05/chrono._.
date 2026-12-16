@@ -3,7 +3,7 @@ from .repository import init
 from .objects import add, rm
 from .commits import commit, log
 from .diff import diff
-from .checkout import checkout
+from .checkout import checkout, restore
 
 def main():
     args = sys.argv
@@ -23,6 +23,12 @@ def main():
         log()
     elif command == "rm":
         rm(args[2])
+    elif command == "restore":
+        if len(sys.argv) < 3:
+            print("Error: Please specify a filename. Example: 'chrono restore main.py'")
+            return
+        filename = sys.argv[2]
+        restore(filename)
     elif command == "help":
         print("Available commands:")
         print("  init - Initialize a new repository")
