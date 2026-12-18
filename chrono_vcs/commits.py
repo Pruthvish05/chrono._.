@@ -43,7 +43,12 @@ def commit(message: str):
             if content:
                 parent = content
     full_snapshot = load_commit_snapshot(parent) if parent else {}
-    full_snapshot.update(index)
+    full_snapshot = load_commit_snapshot(parent) if parent else {}
+    for filename, file_hash in index.items():
+        if file_hash is None:
+            full_snapshot.pop(filename, None)  # Stop tracking this file
+        else:
+            full_snapshot[filename] = file_hash
     commit_data = {
         'message': message,
         'files': full_snapshot,
